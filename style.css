@@ -1054,3 +1054,24 @@ footer {
   .contact-new-inner { grid-template-columns: 1fr; }
   .contact-side-panel { display: none; }
 }
+
+
+/* --- additions: portfolio links + free trial --- */
+.portfolio-links { display:flex; gap:10px; flex-wrap:wrap; margin-top:18px; }
+.portfolio-links .mc-btn { font-size:9px; padding:12px 14px; }
+.trial-box { max-width:760px; margin:0 auto; padding:36px 32px; text-align:center; background:#0F1F0F; box-shadow:6px 6px 0 #000; border:3px solid var(--emerald); }
+.trial-box p { font-size:14px; color:var(--muted); line-height:1.8; font-weight:600; margin:0 auto 18px; max-width:620px; }
+.trial-box h2 { margin-bottom:18px; }
+#free-trial { padding:60px 24px; }
+
+.portfolio-thumb-img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; z-index:1; display:block; }
+
+.avatar-round { position:relative; z-index:1; width:128px; height:128px; border-radius:50%; border:4px solid var(--emerald); background:#070D10; box-sizing:border-box; object-fit:cover; display:block; box-shadow:0 0 0 4px rgba(0,0,0,0.5), 0 0 24px rgba(23,221,98,0.25); }
+
+.trial-steps { display:flex; gap:12px; max-width:640px; margin:0 auto 22px; }
+.trial-steps div { flex:1; background:#142414; border:2px solid #2E4A2E; padding:14px 12px; font-size:12px; line-height:1.6; font-weight:700; color:#E8E2D2; text-align:left; }
+.trial-steps span { display:block; font-family:'Press Start 2P',monospace; font-size:10px; color:var(--emerald); margin-bottom:8px; }
+.trial-box .trial-note { font-size:12px; margin:18px auto 0; }
+@media (max-width:640px) { .trial-steps { flex-direction:column; } }
+
+.trial-video { display:block; width:100%; max-width:640px; aspect-ratio:16/9; margin:28px auto 0; background:#0A140A; border:3px solid var(--emerald); box-shadow:6px 6px 0 #000; }
